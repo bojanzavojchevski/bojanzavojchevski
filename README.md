@@ -23,8 +23,8 @@ I'm interested in software development, particularly backend development with C#
 ## Currently Learning
 
 - Deepening my knowledge of C# and .NET
-- Software architecture and design patterns
-- Software engineering principles (SOLID, DDD, Clean Architecture)
+- SOLID principles and design patterns
+- Clean Architecture and Domain-Driven Design (DDD)
 - Distributed systems and event-driven architecture
 
 ## Contact
